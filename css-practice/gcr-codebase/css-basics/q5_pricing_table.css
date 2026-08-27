@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8fafc;
+    padding: 3rem 2rem;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: #1e293b;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.plan {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 2rem 1.5rem;
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.plan:hover {
+    transform: scale(1.05);
+    background-color: #f0f9ff;
+}
+
+.plan h2 {
+    color: #1e293b;
+    margin-bottom: 1rem;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 1.5rem;
+}
+
+.price span {
+    font-size: 1rem;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.plan ul {
+    list-style: none;
+    flex: 1;
+    margin-bottom: 1.5rem;
+}
+
+.plan ul li {
+    padding: 0.5rem 0;
+    color: #475569;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.plan-btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.7rem 0;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.plan-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.popular {
+    border: 3px solid #f59e0b;
+    box-shadow: 0 6px 16px rgba(245, 158, 11, 0.25);
+}

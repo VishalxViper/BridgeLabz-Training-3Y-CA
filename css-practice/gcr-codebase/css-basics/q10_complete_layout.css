@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1e293b;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: rgba(15, 23, 42, 0.95);
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 6%;
+    z-index: 50;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.site-header nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    margin-left: 1.8rem;
+    font-weight: 500;
+}
+
+.site-header nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    position: relative;
+    height: 70vh;
+    background-image: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.6)),
+        url('https://picsum.photos/id/1043/1400/800');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    text-align: center;
+    color: #ffffff;
+    padding: 2rem;
+}
+
+.hero-overlay h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.hero-overlay p {
+    font-size: 1.2rem;
+}
+
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem 8%;
+    background-color: #f8fafc;
+}
+
+.about-text {
+    flex: 1 1 300px;
+}
+
+.about-text h2 {
+    margin-bottom: 1rem;
+    color: #0f172a;
+}
+
+.about-text p {
+    line-height: 1.7;
+    color: #475569;
+}
+
+.about-image {
+    flex: 1 1 300px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    outline: 3px solid #cbd5e1;
+    outline-offset: 4px;
+}
+
+.services {
+    padding: 4rem 8%;
+    background: radial-gradient(circle at top left, #dbeafe, #eff6ff);
+    text-align: center;
+}
+
+.services h2 {
+    margin-bottom: 2rem;
+    color: #0f172a;
+}
+
+.service-boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.service-box {
+    background-color: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    padding: 1.8rem;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.1);
+}
+
+.service-box h3 {
+    color: #1d4ed8;
+    margin-bottom: 0.6rem;
+}
+
+.service-box p {
+    color: #475569;
+}
+
+.contact {
+    padding: 4rem 8%;
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 1.5rem;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    max-width: 420px;
+    margin: 0 auto;
+    gap: 1rem;
+}
+
+.contact input,
+.contact textarea {
+    padding: 0.8rem;
+    border-radius: 6px;
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.contact button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact button:hover {
+    background-color: #1d4ed8;
+}
+
+.site-footer {
+    background-color: #020617;
+    color: #94a3b8;
+    text-align: center;
+    padding: 1.5rem 0;
+}

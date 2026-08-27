@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e7e5e4;
+    padding: 2rem;
+}
+
+.page {
+    background-color: #fefce8;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.magazine-heading {
+    font-family: 'Georgia', serif;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    column-span: all;
+    color: #1c1917;
+}
+
+.columns {
+    column-count: 3;
+    column-gap: 2rem;
+    font-family: 'Georgia', serif;
+    text-align: justify;
+    color: #292524;
+    line-height: 1.6;
+}
+
+.columns p {
+    margin-bottom: 1rem;
+}
+
+.float-img {
+    float: left;
+    width: 220px;
+    height: 220px;
+    margin: 0 1rem 0.5rem 0;
+    border-radius: 6px;
+}
+
+@media (max-width: 700px) {
+    .columns {
+        column-count: 1;
+    }
+
+    .float-img {
+        float: none;
+        display: block;
+        margin: 0 auto 1rem auto;
+    }
+}

@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #1f2937;
+}
+
+header {
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+nav {
+    background-color: #1e293b;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem 0;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.section {
+    width: 100%;
+    padding: 4rem 8%;
+    border-bottom: 4px solid #cbd5e1;
+}
+
+.section h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+.section p {
+    max-width: 700px;
+    line-height: 1.7;
+    font-size: 1.05rem;
+    color: #f1f5f9;
+}
+
+.gradient-linear {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+}
+
+.gradient-radial {
+    background: radial-gradient(circle at center, #7c2d12, #431407);
+}
+
+.fixed-bg-one {
+    background-image: url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 6rem 8%;
+}
+
+.fixed-bg-two {
+    background-image: url('https://images.unsplash.com/photo-1493780474015-ba834fd0ce2f');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 6rem 8%;
+}
+
+footer {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 1.5rem 0;
+}
