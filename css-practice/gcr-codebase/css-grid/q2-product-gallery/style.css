@@ -1,0 +1,74 @@
+/* Q2 — 4-Column Product Gallery (CSS Grid) */
+:root {
+  --ink: #202225;
+  --paper: #fafafa;
+  --line: #e2e2e0;
+  --accent: #2f6f4f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.page-header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.thumb {
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(135deg, #d7e6dc, #b7d3c2);
+}
+
+.card h3 {
+  margin: 0.9rem 1rem 0.3rem;
+  font-size: 1rem;
+}
+
+.card .price {
+  margin: 0 1rem 1rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Tablet: 2 columns */
+@media (max-width: 900px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: 1 column */
+@media (max-width: 500px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}

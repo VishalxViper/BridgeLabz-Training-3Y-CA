@@ -1,0 +1,125 @@
+/* Q10 — Responsive Webpage Combining Flexbox and Grid */
+:root {
+  --ink: #20242b;
+  --paper: #f5f6f4;
+  --accent: #234e70;
+  --line: #dfe2e0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* Header uses Flexbox: logo + nav */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 2rem;
+  background: var(--accent);
+  color: #fff;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Main area: 2-column Grid, article + sidebar */
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+}
+
+.article h1 {
+  font-size: 1.9rem;
+  margin-top: 0;
+}
+
+/* Title animates in on load */
+.reveal {
+  animation: fadeUp 0.7s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Inside the article: three boxes aligned with Flexbox */
+.feature-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  flex: 1 1 150px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.sidebar {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1.25rem;
+  height: fit-content;
+}
+
+.sidebar ul {
+  padding-left: 1.1rem;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 0.6rem;
+}
+
+/* Footer: full width, centered */
+.site-footer {
+  text-align: center;
+  padding: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+
+/* Collapse to a single column on mobile */
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .site-header {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}

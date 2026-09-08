@@ -1,0 +1,50 @@
+/* Q8 — Photo Gallery with auto-fit Grid */
+:root {
+  --ink: #1c1c1c;
+  --paper: #0f1113;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: #f2f2f2;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.page-header {
+  padding: 1.5rem 2rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+  padding: 0 2rem 2rem;
+}
+
+.photo {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #1a1d20;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.photo:hover img {
+  transform: scale(1.08);
+}
+
+.photo figcaption {
+  padding: 0.6rem 0.8rem;
+  font-size: 0.9rem;
+  color: #cfcfcf;
+}

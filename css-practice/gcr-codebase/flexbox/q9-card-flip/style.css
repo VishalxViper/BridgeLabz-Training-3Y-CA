@@ -1,0 +1,70 @@
+/* Q9 — Card Flip Animation (Flexbox centering + 3D transforms) */
+:root {
+  --ink: #1b1b1b;
+  --paper: #efe9e1;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--paper);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+}
+
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-scene {
+  width: 260px;
+  height: 320px;
+  perspective: 1000px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease;
+}
+
+.card-scene:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card-front {
+  background: #fff;
+  border: 1px solid #ddd3c4;
+}
+
+.card-front img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card-back {
+  background: #2c3e50;
+  color: #fff;
+  transform: rotateY(180deg);
+}

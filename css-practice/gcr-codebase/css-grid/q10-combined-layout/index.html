@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Combined Layout | Flexbox + Grid</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Northwind</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Articles</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <article class="article">
+      <h1 class="reveal">Combining Flexbox and Grid Without the Headache</h1>
+      <p>Grid handles the page's overall two-dimensional structure — article next
+      to sidebar — while Flexbox takes care of the smaller, one-dimensional runs
+      of content inside each piece.</p>
+
+      <div class="feature-row">
+        <div class="feature-box">Fast to build</div>
+        <div class="feature-box">Easy to maintain</div>
+        <div class="feature-box">Responsive by default</div>
+      </div>
+    </article>
+
+    <aside class="sidebar">
+      <h2>Related</h2>
+      <ul>
+        <li>A Guide to grid-template-areas</li>
+        <li>Flexbox Alignment Cheatsheet</li>
+        <li>When to Reach for Grid</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Northwind Journal. All rights reserved.</p>
+  </footer>
+</body>
+</html>

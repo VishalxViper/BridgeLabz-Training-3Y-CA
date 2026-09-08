@@ -1,0 +1,81 @@
+/* Q3 — 3-Section Homepage (Flexbox) */
+:root {
+  --ink: #1c1f1a;
+  --paper: #eef1e9;
+  --accent: #3f6b4a;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* Header: nav spaced evenly */
+.site-header {
+  padding: 1.2rem 2rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-around;
+}
+
+.nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: var(--accent);
+}
+
+/* Main: three boxes horizontally aligned, grows to fill space */
+.main {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 3rem 2rem;
+}
+
+.box {
+  flex: 1 1 260px;
+  max-width: 320px;
+  background: #fff;
+  border: 1px solid #d7ddd0;
+  border-radius: 4px;
+  padding: 1.75rem;
+  transition: transform 0.25s ease;
+}
+
+.box:hover {
+  transform: rotate(2deg);
+}
+
+.box h2 {
+  margin-top: 0;
+  color: var(--accent);
+}
+
+/* Footer: full width, stays at bottom */
+.site-footer {
+  padding: 1.2rem 2rem;
+  text-align: center;
+  background: var(--accent);
+  color: #fff;
+}
