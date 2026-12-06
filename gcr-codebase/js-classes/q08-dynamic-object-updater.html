@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q8 - Dynamic Object Updater</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 460px; margin: 2rem auto; padding: 0 1rem; }
+    .field { margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.3rem; }
+    input { padding: 0.55rem; border: 1.5px solid #cbd5e1; border-radius: 6px; }
+    button { padding: 0.65rem 1.2rem; background: #2563eb; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+    #userDisplay { margin-top: 1.5rem; padding: 1rem; background: #f1f5f9; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Edit User Profile</h1>
+  <form id="userEditForm">
+    <div class="field">
+      <label for="editName">Name</label>
+      <input id="editName" type="text" required />
+    </div>
+    <div class="field">
+      <label for="editEmail">Email</label>
+      <input id="editEmail" type="email" required />
+    </div>
+    <div class="field">
+      <label for="editAge">Age</label>
+      <input id="editAge" type="number" min="1" required />
+    </div>
+    <button type="submit">Update User Object</button>
+  </form>
+  <section id="userDisplay"></section>
+  <script src="q08-dynamic-object-updater.js"></script>
+</body>
+</html>

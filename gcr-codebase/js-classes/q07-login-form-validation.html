@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q7 - Login Form Validation</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 440px; margin: 2rem auto; padding: 0 1rem; }
+    .field { margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.3rem; }
+    input { padding: 0.55rem; border: 1.5px solid #cbd5e1; border-radius: 6px; }
+    button { padding: 0.65rem 1.2rem; background: #0f172a; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+    #loginFeedback { margin-top: 1rem; font-size: 0.92rem; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <h1>Login Validation</h1>
+  <form id="loginForm" novalidate>
+    <div class="field">
+      <label for="username">Username (min 5 chars)</label>
+      <input id="username" type="text" placeholder="Enter username" />
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Min 8 chars, upper, lower, digit, symbol" />
+    </div>
+    <button type="submit">Sign In</button>
+  </form>
+  <div id="loginFeedback"></div>
+  <script src="q07-login-form-validation.js"></script>
+</body>
+</html>
