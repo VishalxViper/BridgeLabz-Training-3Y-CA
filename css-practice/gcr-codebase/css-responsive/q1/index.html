@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Image Filter Gallery</title>
+  <link rel="stylesheet" href="responsive-image-filter-gallery.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>Responsive Image Filter Gallery</h1>
+    <p>Hover over each card to remove its CSS filter with a smooth transition.</p>
+  </header>
+
+  <main class="gallery-wrapper">
+    <section class="filter-grid" aria-label="Six filtered images">
+      <figure class="filter-card">
+        <img class="filter-blur" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><defs><linearGradient id='g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%231d4ed8'/><stop offset='100%' stop-color='%2338bdf8'/></linearGradient></defs><rect width='600' height='400' fill='url(%23g1)'/><circle cx='460' cy='110' r='55' fill='%23fde047'/><polygon points='0,400 220,170 430,400' fill='%230f172a' opacity='0.6'/><polygon points='190,400 390,140 600,400' fill='%231e293b' opacity='0.8'/></svg>" alt="Blue mountain peaks" />
+        <figcaption>1. Blur Filter (blur(3px))</figcaption>
+      </figure>
+
+      <figure class="filter-card">
+        <img class="filter-grayscale" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><defs><linearGradient id='g2' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23059669'/><stop offset='100%' stop-color='%2334d399'/></linearGradient></defs><rect width='600' height='400' fill='url(%23g2)'/><circle cx='140' cy='120' r='50' fill='%23fef08a'/><path d='M0,290 Q160,230 320,290 T600,280 L600,400 L0,400 Z' fill='%23064e3b'/></svg>" alt="Emerald rolling valley" />
+        <figcaption>2. Grayscale Filter (grayscale(100%))</figcaption>
+      </figure>
+
+      <figure class="filter-card">
+        <img class="filter-sepia" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><defs><linearGradient id='g3' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='%23ea580c'/><stop offset='100%' stop-color='%237c2d12'/></linearGradient></defs><rect width='600' height='400' fill='url(%23g3)'/><circle cx='300' cy='210' r='85' fill='%23fef08a'/><rect y='270' width='600' height='130' fill='%23431407'/></svg>" alt="Warm desert sunset" />
+        <figcaption>3. Sepia Filter (sepia(90%))</figcaption>
+      </figure>
+
+      <figure class="filter-card">
+        <img class="filter-brightness" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><defs><linearGradient id='g4' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%230284c7'/><stop offset='100%' stop-color='%230f766e'/></linearGradient></defs><rect width='600' height='400' fill='url(%23g4)'/><path d='M0,240 Q150,200 300,240 T600,240 L600,400 L0,400 Z' fill='%23115e59'/><path d='M0,300 Q150,260 300,300 T600,300 L600,400 L0,400 Z' fill='%23042f2e'/></svg>" alt="Teal coastal waves" />
+        <figcaption>4. Brightness Filter (brightness(60%))</figcaption>
+      </figure>
+
+      <figure class="filter-card">
+        <img class="filter-contrast" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><defs><linearGradient id='g5' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%236d28d9'/><stop offset='100%' stop-color='%23ec4899'/></linearGradient></defs><rect width='600' height='400' fill='url(%23g5)'/><rect x='90' y='150' width='70' height='250' fill='%231e1b4b'/><rect x='190' y='100' width='90' height='300' fill='%23312e81'/><rect x='310' y='170' width='80' height='230' fill='%231e1b4b'/><rect x='420' y='120' width='85' height='280' fill='%23312e81'/></svg>" alt="Twilight city skyline" />
+        <figcaption>5. Contrast Filter (contrast(185%))</figcaption>
+      </figure>
+
+      <figure class="filter-card">
+        <img class="filter-hue" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><defs><linearGradient id='g6' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23d97706'/><stop offset='100%' stop-color='%23ef4444'/></linearGradient></defs><rect width='600' height='400' fill='url(%23g6)'/><circle cx='300' cy='190' r='90' fill='%23fef3c7' opacity='0.85'/><circle cx='300' cy='190' r='45' fill='%23b45309'/></svg>" alt="Warm geometric sun" />
+        <figcaption>6. Hue-Rotate Filter (hue-rotate(150deg))</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Assignment 9 &bull; Q1. Responsive Image Filter Gallery</p>
+  </footer>
+</body>
+</html>

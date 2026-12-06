@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header,
+.footer {
+  text-align: center;
+  padding: 1.35rem 1rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.header p {
+  color: #cbd5e1;
+  margin-top: 0.3rem;
+}
+
+.compare-wrapper {
+  flex: 1;
+  max-width: 1120px;
+  width: 100%;
+  margin: 2.25rem auto;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Side-by-side comparison on desktop */
+.compare-pair {
+  display: flex;
+  gap: 1.75rem;
+  width: 100%;
+}
+
+.compare-card {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+}
+
+.compare-card img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Right image has CSS filter applied and fades away smoothly on hover */
+.img-after {
+  filter: contrast(175%) brightness(75%) saturate(150%);
+  transition: filter 0.45s ease;
+}
+
+.img-after:hover {
+  filter: contrast(100%) brightness(100%) saturate(100%);
+}
+
+figcaption {
+  padding: 0.95rem 1rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+/* Below 700px, stack both images vertically with captions */
+@media (max-width: 699px) {
+  .compare-pair {
+    flex-direction: column;
+  }
+}

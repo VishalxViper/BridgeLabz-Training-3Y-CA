@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q7 - Task Tracker with Badges</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-light">
+  <!-- Header with pending tasks badge counter -->
+  <header class="bg-dark text-white py-4">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <h1 class="h3 fw-bold mb-0">
+        Sprint Task Tracker
+        <span class="badge bg-warning text-dark ms-2">4 Pending</span>
+      </h1>
+      <button type="button" class="btn btn-success">
+        Completed <span class="badge bg-light text-dark ms-1">9</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <section class="card shadow-sm border-0 rounded-4 p-4">
+      <h2 class="h5 fw-bold mb-3">Active Tasks</h2>
+
+      <!-- Bootstrap .list-group with contextual priority badges -->
+      <ul class="list-group">
+        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+          <span>Configure SSL certificate for staging domain</span>
+          <span class="badge bg-danger rounded-pill">High</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+          <span>Refactor responsive navigation breakpoints</span>
+          <span class="badge bg-warning text-dark rounded-pill">Medium</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+          <span>Audit database query indexes</span>
+          <span class="badge bg-danger rounded-pill">High</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+          <span>Update README screenshots</span>
+          <span class="badge bg-info text-dark rounded-pill">Low</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-auto">
+    <small>Assignment 10 &bull; Question 7</small>
+  </footer>
+</body>
+</html>

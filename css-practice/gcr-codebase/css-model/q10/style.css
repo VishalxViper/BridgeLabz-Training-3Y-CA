@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  background-color: #0f172a;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Horizontal navigation bar with 5 links */
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-link {
+  display: block;
+  text-decoration: none;
+  color: #e2e8f0;
+  font-weight: 600;
+  padding: 0.65rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  /* Required hover transition */
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+  background-color: #1e293b;
+  border-color: #38bdf8;
+  transform: translateY(-2px);
+}
+
+/* Highlight active link with distinct background and bottom underline */
+.nav-link.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-bottom: 3px solid #93c5fd;
+}
+
+.main-area {
+  flex: 1;
+  text-align: center;
+  padding: 3rem 1.25rem;
+}
+
+.main-area p {
+  color: #475569;
+  margin-top: 0.5rem;
+}
+
+/* Centered footer text */
+.site-footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1.25rem 1rem;
+  font-size: 0.92rem;
+}
+
+/* Stack vertically below 700px */
+@media (max-width: 699px) {
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .nav-link {
+    text-align: center;
+  }
+}

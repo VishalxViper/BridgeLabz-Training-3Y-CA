@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive CSS Cheat Sheet</title>
+  <link rel="stylesheet" href="responsive-css-cheat-sheet.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Responsive CSS Cheat Sheet</h1>
+    <p>Core concepts in a 3-column grid that converts to key-value rows below 700px.</p>
+  </header>
+
+  <main class="sheet-wrapper">
+    <section class="cheat-grid" aria-label="CSS concepts cheat sheet">
+      <article class="cheat-box">
+        <h2>Filters</h2>
+        <p>Adjust visual rendering with <code>filter: grayscale(100%) blur(2px);</code> and smoothly reset on hover.</p>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Media Queries</h2>
+        <p>Apply conditional breakpoints such as <code>@media (max-width: 700px)</code> to adapt layouts per screen width.</p>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Responsive Design</h2>
+        <p>Combine fluid grids (<code>repeat(auto-fit, minmax())</code>), flexible media, and relative units.</p>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Typography</h2>
+        <p>Scale text fluidly with <code>font-size: clamp(1rem, 2.5vw, 2rem);</code> and comfortable line heights.</p>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Flexbox Alignment</h2>
+        <p>Distribute items in one dimension using <code>display: flex;</code>, <code>gap</code>, and <code>flex-wrap</code>.</p>
+      </article>
+
+      <article class="cheat-box">
+        <h2>Transitions &amp; Transforms</h2>
+        <p>Animate <code>transform: translateY(-6px);</code> smoothly with <code>transition: all 0.3s ease;</code>.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Assignment 9 &bull; Q6. Responsive CSS Cheat Sheet</p>
+  </footer>
+</body>
+</html>

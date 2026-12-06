@@ -1,0 +1,95 @@
+/* Global reset and readable typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.page-header,
+.page-footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.page-header p {
+  color: #cbd5e1;
+  margin-top: 0.35rem;
+}
+
+.demo-container {
+  max-width: 1200px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+}
+
+/* Arrange boxes horizontally using Flexbox */
+.box-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+/* Base box styling with smooth border-color transition on hover */
+.demo-box {
+  flex: 1 1 220px;
+  max-width: 270px;
+  background-color: #ffffff;
+  border-width: 4px;
+  border-color: #334155;
+  transition: border-color 0.35s ease, transform 0.35s ease;
+}
+
+.demo-box h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  color: #0f172a;
+}
+
+.demo-box p {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+/* Individual border styles, border-radius, and padding values */
+.box-solid {
+  border-style: solid;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.box-dashed {
+  border-style: dashed;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.box-double {
+  border-width: 6px;
+  border-style: double;
+  border-radius: 12px;
+  padding: 20px 28px;
+}
+
+.box-groove {
+  border-width: 6px;
+  border-style: groove;
+  border-radius: 28px;
+  padding: 32px;
+}
+
+/* Hover effect changing border color smoothly */
+.demo-box:hover {
+  border-color: #2563eb;
+  transform: translateY(-3px);
+}

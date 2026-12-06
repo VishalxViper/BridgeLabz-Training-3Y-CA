@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header with logo on left and navigation links on right */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #38bdf8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+.main-content {
+  flex: 1;
+  max-width: 1140px;
+  width: 100%;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Three feature boxes arranged horizontally */
+.features-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.feature-box {
+  flex: 1;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.75rem;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-box h2 {
+  font-size: 1.25rem;
+  color: #1d4ed8;
+  margin-bottom: 0.6rem;
+}
+
+.feature-box p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* Slight scale-up on hover */
+.feature-box:hover {
+  transform: scale(1.04);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.14);
+}
+
+/* Centered footer at bottom */
+.site-footer {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  background-color: #0f172a;
+  color: #cbd5e1;
+}
+
+/* Stack feature boxes vertically below 750px */
+@media (max-width: 749px) {
+  .site-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .features-row {
+    flex-direction: column;
+  }
+}

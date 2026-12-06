@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q4 - CSS Selectors Practice Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="top-banner">
+    <h1>CSS Selectors Practice Page</h1>
+    <p>Element, Class, ID, Attribute, and Combinator Selectors</p>
+  </header>
+
+  <main class="page-body">
+    <section class="card">
+      <h2>Combinators &amp; Paragraphs</h2>
+      <p class="intro-text">Direct child paragraph styled with the &gt; combinator.</p>
+      <div class="nested-box">
+        <p>Nested paragraph styled via descendant combinator (section p).</p>
+      </div>
+      <h3>Subheading Trigger</h3>
+      <p>Adjacent sibling paragraph (+ combinator) right after h3.</p>
+      <p>General sibling paragraph (~ combinator) following h3.</p>
+    </section>
+
+    <section class="card">
+      <h2>Lists &amp; Attribute Selectors</h2>
+      <ul class="link-list">
+        <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs (External HTTPS)</a></li>
+        <li><a href="#top-banner">Back to Top (Internal Anchor)</a></li>
+        <li><a href="https://www.w3.org" target="_blank">W3C Standards (External HTTPS)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Assignment 8 &bull; Question 4</p>
+  </footer>
+</body>
+</html>

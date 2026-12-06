@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q10 - Travel Agency Showcase</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span class="h4 fw-bold mb-0 text-info">Horizon Travels</span>
+      <span class="small text-light">Curated Global Escapes</span>
+    </div>
+  </header>
+
+  <main class="container my-4">
+    <!-- Bootstrap Carousel with 3 destination slides and custom data-bs-interval -->
+    <section aria-label="Featured destinations">
+      <div id="destinationCarousel" class="carousel slide rounded-4 overflow-hidden shadow" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="3000">
+            <img
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='460'><defs><linearGradient id='s1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%230284c7'/><stop offset='100%' stop-color='%231e3a8a'/></linearGradient></defs><rect width='1200' height='460' fill='url(%23s1)'/><circle cx='960' cy='110' r='65' fill='%23fde047' opacity='0.85'/><polygon points='0,460 360,180 720,460' fill='%230f172a' opacity='0.45'/><polygon points='420,460 800,150 1200,460' fill='%231e293b' opacity='0.65'/></svg>"
+              class="d-block w-100"
+              alt="Swiss Alps"
+            />
+            <div class="carousel-caption bg-dark bg-opacity-50 rounded-3 p-3">
+              <h2 class="h4 fw-bold">Swiss Alps Express</h2>
+              <p class="mb-0">Scenic glacier railways and alpine chalets starting at $1,299.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item" data-bs-interval="4000">
+            <img
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='460'><defs><linearGradient id='s2' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%230d9488'/><stop offset='100%' stop-color='%23065f46'/></linearGradient></defs><rect width='1200' height='460' fill='url(%23s2)'/><circle cx='240' cy='120' r='60' fill='%23fef08a' opacity='0.8'/><path d='M0,330 Q300,260 600,330 T1200,320 L1200,460 L0,460 Z' fill='%23042f2e'/></svg>"
+              class="d-block w-100"
+              alt="Bali Retreat"
+            />
+            <div class="carousel-caption bg-dark bg-opacity-50 rounded-3 p-3">
+              <h2 class="h4 fw-bold">Bali Tropical Retreat</h2>
+              <p class="mb-0">Emerald rice terraces, private villas, and coastal sunsets.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item" data-bs-interval="3500">
+            <img
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='460'><defs><linearGradient id='s3' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='%23ea580c'/><stop offset='100%' stop-color='%237c2d12'/></linearGradient></defs><rect width='1200' height='460' fill='url(%23s3)'/><circle cx='600' cy='220' r='105' fill='%23fef08a' opacity='0.9'/><rect y='310' width='1200' height='150' fill='%23431407'/></svg>"
+              class="d-block w-100"
+              alt="Kyoto Autumn Tour"
+            />
+            <div class="carousel-caption bg-dark bg-opacity-50 rounded-3 p-3">
+              <h2 class="h4 fw-bold">Kyoto Cultural Heritage</h2>
+              <p class="mb-0">Guided temple walks, tea ceremonies, and bullet-train passes.</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#destinationCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#destinationCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Booking completion progress bar -->
+    <section class="bg-white p-4 rounded-4 shadow-sm mt-4" aria-label="Booking progress">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h3 class="h6 fw-bold mb-0">Summer Season Seat Availability &amp; Booking Progress</h3>
+        <span class="badge bg-primary">70% Booked</span>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Booking completion" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="height: 24px;">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-success fw-semibold" style="width: 70%;">
+          70% Complete
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-4 mt-auto">
+    <div class="container">
+      <p class="mb-1 fw-semibold">Horizon Travels Agency</p>
+      <small class="text-secondary">Email: bookings@horizontravels.com &bull; Phone: +91-98100-55432 &bull; Assignment 10 Q10</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle required for interactive Carousel -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

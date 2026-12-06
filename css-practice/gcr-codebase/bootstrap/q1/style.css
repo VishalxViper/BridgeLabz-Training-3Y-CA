@@ -1,0 +1,10 @@
+/* Custom supplemental styles for NovaCloud Landing Page */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+}

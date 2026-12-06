@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+.header,
+.footer {
+  text-align: center;
+  padding: 1.35rem 1rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.header p {
+  color: #cbd5e1;
+  margin-top: 0.25rem;
+}
+
+.sheet-wrapper {
+  max-width: 1140px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+/* Large screens: 3-column CSS Grid */
+.cheat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.cheat-box {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 1.35rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cheat-box:hover {
+  transform: translateY(-4px);
+  border-color: #2563eb;
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.14);
+}
+
+.cheat-box h2 {
+  font-size: 1.15rem;
+  color: #1d4ed8;
+  margin-bottom: 0.5rem;
+}
+
+.cheat-box p {
+  font-size: 0.94rem;
+  color: #334155;
+}
+
+code {
+  background-color: #eff6ff;
+  color: #1e40af;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.86rem;
+}
+
+/* Small screens (below 700px): stacked rows where heading is key followed by value */
+@media (max-width: 699px) {
+  .cheat-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .cheat-box {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 1rem 1.15rem;
+  }
+
+  .cheat-box h2 {
+    flex: 0 0 140px;
+    font-size: 1rem;
+    margin-bottom: 0;
+  }
+
+  .cheat-box h2::after {
+    content: ":";
+  }
+
+  .cheat-box p {
+    flex: 1;
+  }
+}

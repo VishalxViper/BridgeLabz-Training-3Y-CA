@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #fafaf9;
+  color: #1c1917;
+}
+
+.article-header {
+  text-align: center;
+  padding: 2.5rem 1.25rem 1.5rem;
+  border-bottom: 1px solid #e7e5e4;
+}
+
+.kicker {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #b45309;
+  margin-bottom: 0.5rem;
+}
+
+.article-header h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0c0a09;
+}
+
+.article-wrapper {
+  max-width: 720px;
+  margin: 2rem auto 3rem;
+  padding: 0 1.5rem;
+}
+
+.article-body p {
+  font-size: 1.08rem;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+  text-align: left;
+  margin-bottom: 1.35rem;
+}
+
+/* ::first-letter and ::first-line pseudo-elements on lead paragraph */
+.lead-paragraph::first-letter {
+  float: left;
+  font-size: 3.1rem;
+  font-weight: 700;
+  line-height: 1;
+  padding-right: 0.5rem;
+  color: #b45309;
+}
+
+.lead-paragraph::first-line {
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  color: #292524;
+}
+
+/* Custom colors for <mark>, <strong>, and <em> */
+mark {
+  background-color: #fef08a;
+  color: #713f12;
+  padding: 0.08rem 0.3rem;
+  border-radius: 3px;
+}
+
+strong {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+em {
+  color: #0f766e;
+  font-style: italic;
+}
+
+.quote-callout {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.02rem;
+  font-weight: 500;
+  text-align: center;
+  color: #44403c;
+  background-color: #f5f5f4;
+  border-left: 4px solid #b45309;
+  padding: 1.1rem 1.25rem;
+  border-radius: 0 8px 8px 0;
+}
+
+.article-footer {
+  text-align: center;
+  padding: 1.25rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.9rem;
+  color: #57534e;
+  border-top: 1px solid #e7e5e4;
+}

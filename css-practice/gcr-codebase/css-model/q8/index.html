@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q8 - Box Model Exploration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>CSS Box Model Exploration</h1>
+    <p>Margin (outer) &rarr; Border &rarr; Padding &rarr; Content (inner)</p>
+  </header>
+
+  <main class="center-stage">
+    <!-- Visual stacked layers showing Margin, Border, Padding, Content -->
+    <section class="layer-margin" aria-label="Margin layer">
+      <span class="layer-label">Margin (32px outer spacing)</span>
+      <div class="layer-border">
+        <span class="layer-label">Border (10px solid frame)</span>
+        <div class="layer-padding">
+          <span class="layer-label">Padding (24px inner breathing room)</span>
+          <div class="layer-content">
+            <h2>Content Box</h2>
+            <p>Holds actual text, images, or child elements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison of content-box vs border-box -->
+    <section class="sizing-comparison" aria-label="box-sizing comparison">
+      <div class="sizing-box default-sizing">
+        <h3>box-sizing: content-box</h3>
+        <p>width: 240px + padding (40px) + border (12px) = <strong>292px</strong> total width.</p>
+      </div>
+
+      <div class="sizing-box border-box-sizing">
+        <h3>box-sizing: border-box</h3>
+        <p>width: 240px includes padding and border = <strong>240px</strong> total width.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Assignment 7 &bull; Question 8</p>
+  </footer>
+</body>
+</html>

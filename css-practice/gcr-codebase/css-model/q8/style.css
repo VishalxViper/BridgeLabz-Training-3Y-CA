@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+.header,
+.footer {
+  text-align: center;
+  padding: 1.25rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.header p {
+  color: #cbd5e1;
+  font-size: 0.92rem;
+  margin-top: 0.25rem;
+}
+
+/* Center demonstration using Flexbox */
+.center-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+}
+
+.layer-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+/* Distinct background colors and outlines for each layer */
+.layer-margin {
+  background-color: #fef3c7;
+  outline: 2px dashed #d97706;
+  padding: 32px;
+  max-width: 560px;
+  width: 100%;
+}
+
+.layer-border {
+  background-color: #fde68a;
+  outline: 2px solid #92400e;
+  border: 10px solid #b45309;
+}
+
+.layer-padding {
+  background-color: #bbf7d0;
+  outline: 2px dashed #15803d;
+  padding: 24px;
+}
+
+.layer-content {
+  background-color: #bfdbfe;
+  outline: 2px solid #1d4ed8;
+  padding: 16px;
+}
+
+.layer-content h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Side-by-side comparison of default content-box vs border-box */
+.sizing-comparison {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.sizing-box {
+  width: 240px;
+  padding: 20px;
+  border: 6px solid #334155;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.default-sizing {
+  box-sizing: content-box;
+  outline: 3px solid #ef4444;
+}
+
+.border-box-sizing {
+  box-sizing: border-box;
+  outline: 3px solid #10b981;
+}
+
+.sizing-box h3 {
+  font-size: 0.98rem;
+  margin-bottom: 0.4rem;
+}
+
+.sizing-box p {
+  font-size: 0.88rem;
+  color: #334155;
+}

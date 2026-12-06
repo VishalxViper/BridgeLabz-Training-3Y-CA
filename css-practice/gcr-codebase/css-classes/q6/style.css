@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header,
+.footer {
+  text-align: center;
+  padding: 1.25rem;
+  background-color: #020617;
+}
+
+.header p {
+  color: #94a3b8;
+  margin-top: 0.25rem;
+}
+
+/* Center animations vertically and horizontally on the page */
+.animation-stage {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.animation-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.anim-card {
+  width: 240px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.anim-card p {
+  margin-top: 0.9rem;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.track {
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Animation 1: Moving box */
+.sliding-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation-name: slideHorizontal;
+  animation-duration: 1.8s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes slideHorizontal {
+  from {
+    transform: translateX(-55px);
+    background-color: #38bdf8;
+  }
+  to {
+    transform: translateX(55px);
+    background-color: #818cf8;
+  }
+}
+
+/* Animation 2: Bouncing ball */
+.bouncing-ball {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #f59e0b;
+  animation-name: bounceBall;
+  animation-duration: 0.9s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 0.3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes bounceBall {
+  from {
+    transform: translateY(-28px);
+  }
+  to {
+    transform: translateY(28px) scaleX(1.12) scaleY(0.9);
+  }
+}
+
+/* Animation 3: Color-changing text */
+.pulse-text {
+  font-size: 1.35rem;
+  font-weight: 800;
+  animation-name: colorShift;
+  animation-duration: 2s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 0.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes colorShift {
+  0% {
+    color: #34d399;
+    transform: scale(0.95);
+  }
+  50% {
+    color: #f472b6;
+  }
+  100% {
+    color: #fbbf24;
+    transform: scale(1.12);
+  }
+}

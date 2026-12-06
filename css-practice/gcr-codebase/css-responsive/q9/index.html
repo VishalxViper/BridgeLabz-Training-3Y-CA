@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Design Principles Summary</title>
+  <link rel="stylesheet" href="responsive-design-principles-summary.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Core Principles of Responsive Web Design</h1>
+    <p>Hover over any principle card to highlight with a gradient and light text.</p>
+  </header>
+
+  <main class="main-wrap">
+    <section class="principles-grid" aria-label="Three responsive design principles">
+      <article class="principle-card">
+        <h2>Fluid Layouts</h2>
+        <p>Size containers using flexible tracks and relative units rather than rigid pixel widths.</p>
+        <pre><code>.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}</code></pre>
+      </article>
+
+      <article class="principle-card">
+        <h2>Flexible Media</h2>
+        <p>Prevent images and videos from overflowing narrow screens by capping maximum width.</p>
+        <pre><code>img {
+  max-width: 100%;
+  height: auto;
+}</code></pre>
+      </article>
+
+      <article class="principle-card">
+        <h2>Breakpoints</h2>
+        <p>Reflow columns at key viewport widths using CSS media queries for optimal legibility.</p>
+        <pre><code>@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+}</code></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Assignment 9 &bull; Q9. Responsive Design Principles Summary</p>
+  </footer>
+</body>
+</html>

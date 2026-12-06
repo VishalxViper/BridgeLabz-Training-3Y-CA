@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header,
+.footer {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.header p {
+  color: #cbd5e1;
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+}
+
+.header code {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+/* Centered responsive layout */
+.center-layout {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.comparison-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+/* Identical declared width, padding, and border on both boxes */
+.compare-box {
+  width: 280px;
+  padding: 25px;
+  border: 8px solid #1e293b;
+  border-radius: 12px;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.compare-box h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.6rem;
+}
+
+.compare-box p {
+  font-size: 0.92rem;
+}
+
+/* Contrasting background colors to highlight total rendered width */
+.content-box-demo {
+  box-sizing: content-box;
+  background-color: #dc2626;
+}
+
+.border-box-demo {
+  box-sizing: border-box;
+  background-color: #059669;
+}

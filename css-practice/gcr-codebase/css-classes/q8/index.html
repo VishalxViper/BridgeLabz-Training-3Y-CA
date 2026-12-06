@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q8 - Box-Sizing Comparison Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Box-Sizing Comparison</h1>
+    <p>Both boxes are styled with <code>width: 280px</code>, <code>padding: 25px</code>, and <code>border: 8px</code>.</p>
+  </header>
+
+  <main class="center-layout">
+    <section class="comparison-row" aria-label="Box sizing comparison">
+      <article class="compare-box content-box-demo">
+        <h2>1. Default (content-box)</h2>
+        <p>
+          Padding and border are added <strong>outside</strong> the specified width.
+          Actual rendered width = 280 + 50 + 16 = <strong>346px</strong>.
+        </p>
+      </article>
+
+      <article class="compare-box border-box-demo">
+        <h2>2. border-box</h2>
+        <p>
+          Padding and border are absorbed <strong>inside</strong> the specified width.
+          Actual rendered width stays exactly <strong>280px</strong>.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Assignment 8 &bull; Question 8</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+/* Subtle custom enhancements alongside Bootstrap utilities */
+img.rounded-circle {
+  object-fit: cover;
+}

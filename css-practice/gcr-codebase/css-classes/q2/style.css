@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header,
+.footer {
+  text-align: center;
+  padding: 1.25rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.header p {
+  color: #cbd5e1;
+  margin-top: 0.25rem;
+}
+
+/* Center all examples vertically and horizontally using Flexbox */
+.center-stage {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.tooltip-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+/* Relative anchor for the absolute tooltip */
+.tooltip-wrapper {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.trigger-badge {
+  padding: 0.75rem 1.4rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+/* Tooltip positioned above the hovered element */
+.tooltip-box {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  padding: 0.6rem 0.8rem;
+  background-color: #1e293b;
+  color: #f8fafc;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.25);
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+/* Small downward arrow under tooltip */
+.tooltip-box::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: #1e293b transparent transparent transparent;
+}
+
+/* Fade in smoothly on hover or keyboard focus */
+.tooltip-wrapper:hover .tooltip-box,
+.tooltip-wrapper:focus .tooltip-box {
+  opacity: 1;
+  visibility: visible;
+}

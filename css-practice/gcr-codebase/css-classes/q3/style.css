@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.header,
+.footer {
+  text-align: center;
+  padding: 1.4rem 1rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.header p {
+  color: #cbd5e1;
+  margin-top: 0.3rem;
+}
+
+.gallery-wrapper {
+  max-width: 1140px;
+  margin: 2.25rem auto;
+  padding: 0 1.25rem;
+}
+
+/* 3-column CSS Grid layout for 6 images */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.gallery-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+}
+
+.image-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+}
+
+.image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* Semi-transparent dark overlay on hover */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.48);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+/* Scale image up (1.1) and darken via overlay on hover */
+.gallery-card:hover .image-frame img {
+  transform: scale(1.1);
+}
+
+.gallery-card:hover .overlay {
+  opacity: 1;
+}
+
+figcaption {
+  padding: 0.9rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1e293b;
+  text-align: center;
+}
+
+/* Stack images in one column below 700px */
+@media (max-width: 699px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}

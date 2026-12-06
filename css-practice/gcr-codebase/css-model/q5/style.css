@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+.header,
+.footer {
+  text-align: center;
+  padding: 1.25rem;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.main-content {
+  max-width: 820px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.panel {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Descendant combinator: matches any <p> inside .panel */
+.panel p {
+  font-size: 0.95rem;
+}
+
+/* Child combinator (>): matches <label> directly inside .panel */
+.panel > label {
+  display: block;
+  font-weight: 600;
+  margin: 0.75rem 0 0.35rem;
+}
+
+/* Attribute selector [type="text"]: targets text inputs */
+input[type="text"] {
+  width: 100%;
+  max-width: 360px;
+  padding: 0.55rem 0.75rem;
+  border: 2px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Pseudo-class :focus: highlights input when focused */
+input[type="text"]:focus {
+  outline: none;
+  border-color: #2563eb;
+  background-color: #eff6ff;
+}
+
+/* Adjacent sibling combinator (+): immediately following <p> after input[type="text"] */
+input[type="text"] + .helper-note {
+  color: #047857;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+/* General sibling combinator (~): any following .extra-note after input[type="text"] */
+input[type="text"] ~ .extra-note {
+  color: #64748b;
+  font-style: italic;
+  margin-top: 0.25rem;
+}
+
+.resource-list {
+  list-style: none;
+  margin-top: 0.75rem;
+}
+
+.resource-list li {
+  padding: 0.45rem 0.6rem;
+  border-radius: 6px;
+}
+
+/* Pseudo-class :nth-child(): shades every even list item */
+.resource-list li:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+/* Pseudo-class :hover on links */
+.resource-list a:hover {
+  text-decoration: underline;
+}
+
+/* Attribute selector [href^="https"]: highlights secure HTTPS links */
+a[href^="https"] {
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+/* Pseudo-element ::before: adds a leading marker before HTTPS links */
+a[href^="https"]::before {
+  content: "[SSL] ";
+  color: #059669;
+  font-size: 0.85rem;
+}
+
+/* Pseudo-element ::after: appends a trailing indicator after list items */
+.resource-list li::after {
+  content: " ->";
+  color: #64748b;
+}

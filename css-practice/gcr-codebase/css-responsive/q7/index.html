@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combined Responsive Web Demo</title>
+  <link rel="stylesheet" href="combined-responsive-web-demo.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <div class="brand">ResponsiveHub</div>
+    <nav class="menu" aria-label="Primary navigation">
+      <a href="#gallery">Gallery</a>
+      <a href="#principles">Principles</a>
+      <a href="#cheatsheet">Cheat Sheet</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="demo-grid">
+    <!-- Section 1: Image Gallery -->
+    <section id="gallery" class="panel gallery-panel">
+      <h2>1. Filtered Image Gallery</h2>
+      <div class="mini-gallery">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200'><rect width='300' height='200' fill='%232563eb'/><circle cx='220' cy='60' r='30' fill='%23fde047'/></svg>" alt="Blue sky graphic" />
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200'><rect width='300' height='200' fill='%23059669'/><polygon points='0,200 150,70 300,200' fill='%23064e3b'/></svg>" alt="Green hill graphic" />
+      </div>
+      <p>Hover each thumbnail to clear the grayscale filter smoothly.</p>
+    </section>
+
+    <!-- Section 2: Explanation of Responsive Design -->
+    <section id="principles" class="panel text-panel">
+      <h2>2. Why Responsive Design Matters</h2>
+      <p>
+        Modern websites run on phones, tablets, and large monitors. Combining Flexbox navigation,
+        CSS Grid sections, fluid <code>clamp()</code> typography, and targeted media queries keeps
+        every interface readable and balanced without duplicate codebases.
+      </p>
+    </section>
+
+    <!-- Section 3: Cheat Sheet Preview -->
+    <section id="cheatsheet" class="panel sheet-panel">
+      <h2>3. Quick Cheat Sheet</h2>
+      <ul>
+        <li><strong>Grid:</strong> <code>grid-template-columns</code></li>
+        <li><strong>Flex:</strong> <code>justify-content</code> &amp; <code>gap</code></li>
+        <li><strong>Type:</strong> <code>clamp(1rem, 2.5vw, 2rem)</code></li>
+        <li><strong>Breakpoint:</strong> <code>@media (max-width: 700px)</code></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <p>Contact: hello@responsivehub.edu &bull; +91-98765-43210 &bull; Assignment 9 Q7</p>
+  </footer>
+</body>
+</html>

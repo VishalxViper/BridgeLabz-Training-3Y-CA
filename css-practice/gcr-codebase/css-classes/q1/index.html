@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q1 - Pseudo-Classes Demonstration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>CSS Pseudo-Classes Demonstration</h1>
+    <p>Interactive states using :hover, :focus, :active, and :nth-child()</p>
+  </header>
+
+  <main class="container">
+    <section class="examples-row" aria-label="Pseudo-class examples">
+      <!-- :hover on link -->
+      <article class="example-card">
+        <a href="#hover-demo" class="demo-link">Hover Over Link</a>
+        <p><strong>:hover</strong> changes link color and underline when the pointer moves over it.</p>
+      </article>
+
+      <!-- :focus on input -->
+      <article class="example-card">
+        <input type="text" class="demo-input" placeholder="Click or Tab here" aria-label="Focus demo input" />
+        <p><strong>:focus</strong> highlights the field border and background when selected via click or keyboard.</p>
+      </article>
+
+      <!-- :active on button -->
+      <article class="example-card">
+        <button type="button" class="demo-btn">Press &amp; Hold Me</button>
+        <p><strong>:active</strong> shifts the button color and position while being clicked.</p>
+      </article>
+
+      <!-- :nth-child() on list items -->
+      <article class="example-card">
+        <ul class="demo-list">
+          <li>First Item (Odd)</li>
+          <li>Second Item (Even)</li>
+          <li>Third Item (Odd)</li>
+          <li>Fourth Item (Even)</li>
+        </ul>
+        <p><strong>:nth-child(even)</strong> alternates background colors across list rows automatically.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Assignment 8 &bull; Question 1</p>
+  </footer>
+</body>
+</html>
