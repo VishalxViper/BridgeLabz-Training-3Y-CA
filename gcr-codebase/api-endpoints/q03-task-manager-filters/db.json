@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Configure Nginx reverse proxy",
+      "priority": "High",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Write unit tests for auth service",
+      "priority": "Medium",
+      "completed": true
+    },
+    {
+      "id": 3,
+      "title": "Clean up unused Docker images",
+      "priority": "Low",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Patch production SSL certificate",
+      "priority": "High",
+      "completed": true
+    },
+    {
+      "id": 5,
+      "title": "Update API Swagger documentation",
+      "priority": "Medium",
+      "completed": false
+    }
+  ]
+}

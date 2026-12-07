@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q3 - Interactive FAQ</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Interactive FAQ</h1>
+      <p class="subtitle">Click question to toggle, hover to color, double-click to collapse all, focus/blur inputs to highlight parent question</p>
+    </header>
+
+    <section aria-label="Frequently Asked Questions">
+      <article class="faq-item">
+        <h2 class="faq-question">1. How do I reset my account password?</h2>
+        <div class="faq-answer">
+          <p>Click "Forgot Password" on the sign-in screen or enter your email below for a reset link:</p>
+          <input type="email" class="answer-input" placeholder="Enter recovery email..." />
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <h2 class="faq-question">2. What payment methods are accepted?</h2>
+        <div class="faq-answer">
+          <p>We support UPI, Visa, Mastercard, RuPay, and NetBanking.</p>
+          <input type="text" class="answer-input" placeholder="Ask a billing follow-up..." />
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <h2 class="faq-question">3. How long does standard shipping take?</h2>
+        <div class="faq-answer">
+          <p>Orders typically arrive within 2 to 4 business days across major cities.</p>
+          <input type="text" class="answer-input" placeholder="Enter PIN code to check..." />
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <h2 class="faq-question">4. Can I upgrade or cancel my subscription anytime?</h2>
+        <div class="faq-answer">
+          <p>Yes, plan changes take effect immediately from your billing dashboard.</p>
+          <input type="text" class="answer-input" placeholder="Optional feedback..." />
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <h2 class="faq-question">5. How do I contact 24/7 technical support?</h2>
+        <div class="faq-answer">
+          <p>Use live chat in the bottom corner or email support@example.com.</p>
+          <input type="text" class="answer-input" placeholder="Describe your issue..." />
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q03-interactive-faq.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q8 - Dynamic Blog Posts</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Dynamic Blog Posts Admin</h1>
+      <p class="subtitle">Append, prepend featured posts, remove last post, attach tags via .before()/.after(), and highlight keywords</p>
+    </header>
+
+    <div class="btn-row">
+      <input id="postTitleInput" type="text" placeholder="Enter blog post title..." />
+      <input id="keywordInput" type="text" placeholder="Highlight keyword (e.g., Cloud)..." />
+    </div>
+
+    <div class="btn-row">
+      <button id="addPostBtn" type="button">Add New Post</button>
+      <button id="prependPostBtn" type="button">Prepend Featured Post</button>
+      <button id="removeLastBtn" type="button" class="danger">Remove Last Post</button>
+      <button id="addTagsBtn" type="button" class="secondary">Add Tags (.before/.after)</button>
+      <button id="highlightKeywordBtn" type="button" class="secondary">Highlight Keyword</button>
+    </div>
+
+    <section id="blogFeed" aria-label="Blog Feed">
+      <article class="blog-post">
+        <h3>Deploying Microservices on AWS Cloud</h3>
+        <p>Best practices for auto-scaling containers and load balancing.</p>
+      </article>
+      <article class="blog-post">
+        <h3>Modern DOM Traversal with jQuery</h3>
+        <p>Clean event delegation and chaining techniques for interactive UIs.</p>
+      </article>
+      <article class="blog-post">
+        <h3>Zero-Downtime Database Migrations</h3>
+        <p>Blue-green deployment strategies for relational schemas.</p>
+      </article>
+      <article class="blog-post">
+        <h3>Securing Cloud Infrastructure with IAM</h3>
+        <p>Applying least-privilege roles across staging and production.</p>
+      </article>
+      <article class="blog-post">
+        <h3>Writing Maintainable JavaScript</h3>
+        <p>Modular patterns and clear naming conventions for teams.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q08-dynamic-blog-posts.js"></script>
+</body>
+</html>

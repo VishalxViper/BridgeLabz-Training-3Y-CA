@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Vishal Kumar",
+      "email": "vishal@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Ananya Sharma",
+      "email": "ananya@gmail.com"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Verma",
+      "email": "rohan@gmail.com"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Patel",
+      "email": "sneha@gmail.com"
+    },
+    {
+      "id": 5,
+      "name": "Kabir Mehta",
+      "email": "kabir@gmail.com"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q3 - Multi-Step Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>3-Step Registration</h1>
+    <p id="stepIndicator" class="step-indicator">Step 1 of 3</p>
+
+    <form id="multiStepForm" novalidate>
+      <div class="step active" data-step="1">
+        <label for="fullName">Step 1: Full Name</label>
+        <input id="fullName" type="text" placeholder="Enter your name" />
+      </div>
+
+      <div class="step" data-step="2">
+        <label for="emailInput">Step 2: Email Address</label>
+        <input id="emailInput" type="email" placeholder="name@example.com" />
+      </div>
+
+      <div class="step" data-step="3">
+        <label for="passwordInput">Step 3: Password (min 6 chars)</label>
+        <input id="passwordInput" type="password" placeholder="Enter password" />
+      </div>
+
+      <p id="stepError" class="error-msg"></p>
+
+      <div class="nav-buttons">
+        <button id="backBtn" type="button">Back</button>
+        <button id="nextBtn" type="button">Next</button>
+        <button id="submitBtn" type="submit" style="display:none;">Complete</button>
+      </div>
+    </form>
+
+    <section id="summaryBox" class="summary-box" style="display:none;"></section>
+  </main>
+  <script src="q03-multi-step-form.js"></script>
+</body>
+</html>

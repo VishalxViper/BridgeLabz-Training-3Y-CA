@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q3 - Task Manager With Filters</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Task Manager With Filters (Port 3003)</h1>
+      <p class="subtitle">Run: npx json-server --watch db.json --port 3003</p>
+    </header>
+
+    <label for="taskFilterSelect"><strong>Filter / Sort Tasks:</strong></label>
+    <select id="taskFilterSelect">
+      <option value="all">All Tasks</option>
+      <option value="Low">Low Priority</option>
+      <option value="Medium">Medium Priority</option>
+      <option value="High">High Priority</option>
+      <option value="completed">Completed</option>
+    </select>
+
+    <ul id="taskList" class="task-list"></ul>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q03-task-manager-filters.js"></script>
+</body>
+</html>

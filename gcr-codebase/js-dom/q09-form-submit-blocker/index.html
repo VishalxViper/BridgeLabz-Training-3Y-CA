@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q9 - Form Submit Blocker with Live Errors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Account Sign-Up</h1>
+    <form id="signupForm" novalidate>
+      <div class="field">
+        <label for="nameInput">Name (required)</label>
+        <input id="nameInput" type="text" placeholder="Your name" />
+        <small id="nameError" class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="emailInput">Email (required, must contain @)</label>
+        <input id="emailInput" type="text" placeholder="you@example.com" />
+        <small id="emailError" class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="passwordInput">Password (min 6 chars)</label>
+        <input id="passwordInput" type="password" placeholder="At least 6 characters" />
+        <small id="passwordError" class="error"></small>
+      </div>
+
+      <button type="submit">Submit Form</button>
+    </form>
+
+    <p id="successBanner" class="success" style="display:none;">Form Submitted Successfully</p>
+  </main>
+  <script src="q09-form-submit-blocker.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q4 - Multi-API Dashboard (Fetch + Promise.all)</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Multi-API Dashboard (Port 3004)</h1>
+      <p class="subtitle">Run: npx json-server --watch db.json --port 3004</p>
+    </header>
+
+    <div id="dashboardWarning" class="status-banner status-warn" style="display:none;">
+      Some data could not be loaded.
+    </div>
+
+    <section class="kpi-grid" aria-label="Dashboard Totals">
+      <article class="kpi-card">
+        <span>Total Users</span>
+        <div id="usersStat" class="skeleton"></div>
+      </article>
+
+      <article class="kpi-card">
+        <span>Total Orders</span>
+        <div id="ordersStat" class="skeleton"></div>
+      </article>
+
+      <article class="kpi-card">
+        <span>Total Products</span>
+        <div id="productsStat" class="skeleton"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="q04-multi-api-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q6 - User Registration With Duplicate Check (Axios)</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>User Registration (Port 3006)</h1>
+      <p class="subtitle">Run: npx json-server --watch db.json --port 3006</p>
+    </header>
+
+    <form id="registerForm">
+      <div class="field-group">
+        <label for="regName">Full Name</label>
+        <input id="regName" type="text" placeholder="Enter your name" required />
+      </div>
+
+      <div class="field-group">
+        <label for="regEmail">Email Address (try vishal@gmail.com to test duplicate check)</label>
+        <input id="regEmail" type="email" placeholder="abc@gmail.com" required />
+      </div>
+
+      <button type="submit">Register User</button>
+    </form>
+
+    <div id="registerStatus" aria-live="polite"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="q06-user-registration-duplicate-check.js"></script>
+</body>
+</html>

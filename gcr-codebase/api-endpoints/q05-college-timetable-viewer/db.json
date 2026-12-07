@@ -1,0 +1,46 @@
+{
+  "timetable": [
+    {
+      "id": 1,
+      "day": "Monday",
+      "subject": "Cloud Computing",
+      "faculty": "Dr. A. Sharma",
+      "time": "09:00 AM - 10:00 AM"
+    },
+    {
+      "id": 2,
+      "day": "Monday",
+      "subject": "Operating Systems",
+      "faculty": "Prof. R. Verma",
+      "time": "10:15 AM - 11:15 AM"
+    },
+    {
+      "id": 3,
+      "day": "Tuesday",
+      "subject": "Database Management Systems",
+      "faculty": "Dr. S. Iyer",
+      "time": "09:00 AM - 10:00 AM"
+    },
+    {
+      "id": 4,
+      "day": "Wednesday",
+      "subject": "DevOps & Containers Lab",
+      "faculty": "Prof. K. Mehta",
+      "time": "11:30 AM - 01:30 PM"
+    },
+    {
+      "id": 5,
+      "day": "Thursday",
+      "subject": "Microprocessors (8086)",
+      "faculty": "Dr. P. Nair",
+      "time": "10:15 AM - 11:15 AM"
+    },
+    {
+      "id": 6,
+      "day": "Friday",
+      "subject": "Discrete Mathematics",
+      "faculty": "Prof. N. Gupta",
+      "time": "02:00 PM - 03:00 PM"
+    }
+  ]
+}

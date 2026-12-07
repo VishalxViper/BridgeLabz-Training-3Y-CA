@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q5 - College Timetable Viewer</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>College Timetable Viewer (Port 3005)</h1>
+      <p class="subtitle">Run: npx json-server --watch db.json --port 3005</p>
+    </header>
+
+    <label for="weekdaySelect"><strong>Select Weekday:</strong></label>
+    <select id="weekdaySelect">
+      <option value="Monday">Monday</option>
+      <option value="Tuesday">Tuesday</option>
+      <option value="Wednesday">Wednesday</option>
+      <option value="Thursday">Thursday</option>
+      <option value="Friday">Friday</option>
+      <option value="Saturday">Saturday</option>
+      <option value="Sunday">Sunday</option>
+    </select>
+
+    <section id="timetableResults" aria-live="polite"></section>
+  </main>
+
+  <script src="q05-college-timetable-viewer.js"></script>
+</body>
+</html>

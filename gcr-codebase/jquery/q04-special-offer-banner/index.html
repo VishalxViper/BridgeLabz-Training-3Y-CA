@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q4 - Special Offer Banner</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Special Offer Banners</h1>
+      <p class="subtitle">Hide, Show, Slide Up/Down, Fade In/Out, and automatic 5-second banner rotation</p>
+    </header>
+
+    <div class="btn-row">
+      <button id="hideBtn" type="button" class="danger">Hide</button>
+      <button id="showBtn" type="button">Show</button>
+      <button id="slideToggleBtn" type="button" class="secondary">Slide Up / Down</button>
+      <button id="fadeOutBtn" type="button" class="secondary">Fade Out</button>
+      <button id="fadeInBtn" type="button">Fade In</button>
+    </div>
+
+    <section id="manualBanners" aria-label="Promotional Offers">
+      <div class="offer-banner">Offer 1: Flat 30% OFF on Cloud &amp; DevOps Bootcamps!</div>
+      <div class="offer-banner">Offer 2: Free Shipping on Orders Above ₹999!</div>
+      <div class="offer-banner">Offer 3: Buy 2 Accessories &amp; Get 1 Free!</div>
+      <div class="offer-banner">Offer 4: Student Discount — Extra 15% Off with .edu Email!</div>
+      <div class="offer-banner">Offer 5: Weekend Flash Sale Ends Tonight at Midnight!</div>
+    </section>
+
+    <section class="rotator-stage" aria-label="Auto-Rotating Banner">
+      <span class="badge">Auto-Rotates Every 5s</span>
+      <p class="auto-slide active">Spotlight 1: Early Bird Annual Pass — Save 40%</p>
+      <p class="auto-slide">Spotlight 2: Refer a Friend &amp; Earn ₹500 Wallet Credit</p>
+      <p class="auto-slide">Spotlight 3: Zero-Cost EMI Available on All Laptops</p>
+      <p class="auto-slide">Spotlight 4: New AI Engineering Track Now Live</p>
+      <p class="auto-slide">Spotlight 5: 24/7 Priority Mentor Support Included</p>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q04-special-offer-banner.js"></script>
+</body>
+</html>

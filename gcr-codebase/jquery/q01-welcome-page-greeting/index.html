@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q1 - Welcome Page Greeting</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Welcome Page Greeting</h1>
+      <p class="subtitle">Time-based greeting, quote switcher, visibility toggle, and click alert</p>
+    </header>
+
+    <section aria-label="Greeting Controls">
+      <div id="greetingBanner" class="greeting-banner" title="Click me for a message">
+        Loading greeting...
+      </div>
+
+      <div class="btn-row">
+        <button id="changeGreetingBtn" type="button">Change Greeting</button>
+        <button id="toggleWelcomeBtn" type="button" class="secondary">Toggle Welcome Message</button>
+      </div>
+
+      <article id="welcomeMessage" class="welcome-box">
+        <p>Welcome to our portal! Explore interactive jQuery components built with semantic HTML5.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q01-welcome-page-greeting.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mechanical Keyboard",
+      "price": 3499,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='180'><rect width='300' height='180' fill='%23dbeafe'/><text x='150' y='96' font-size='20' font-family='sans-serif' text-anchor='middle' fill='%231e3a8a'>Keyboard</text></svg>"
+    },
+    {
+      "id": 2,
+      "name": "Wireless Ergonomic Mouse",
+      "price": 1499,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='180'><rect width='300' height='180' fill='%23dcfce7'/><text x='150' y='96' font-size='20' font-family='sans-serif' text-anchor='middle' fill='%2314532d'>Mouse</text></svg>"
+    },
+    {
+      "id": 3,
+      "name": "27-Inch 4K Monitor",
+      "price": 24999,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='180'><rect width='300' height='180' fill='%23fef3c7'/><text x='150' y='96' font-size='20' font-family='sans-serif' text-anchor='middle' fill='%2378350f'>4K Monitor</text></svg>"
+    },
+    {
+      "id": 4,
+      "name": "Noise-Cancelling Headphones",
+      "price": 7999,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='180'><rect width='300' height='180' fill='%23fce7f3'/><text x='150' y='96' font-size='20' font-family='sans-serif' text-anchor='middle' fill='%23831843'>Headphones</text></svg>"
+    },
+    {
+      "id": 5,
+      "name": "USB-C Docking Station",
+      "price": 4299,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='180'><rect width='300' height='180' fill='%23e0e7ff'/><text x='150' y='96' font-size='20' font-family='sans-serif' text-anchor='middle' fill='%23312e81'>USB-C Dock</text></svg>"
+    },
+    {
+      "id": 6,
+      "name": "1080p Autofocus Webcam",
+      "price": 2899,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='180'><rect width='300' height='180' fill='%23ffedd5'/><text x='150' y='96' font-size='20' font-family='sans-serif' text-anchor='middle' fill='%237c2d12'>Webcam</text></svg>"
+    }
+  ]
+}

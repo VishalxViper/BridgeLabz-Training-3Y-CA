@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q9 - Multi-jQuery Widgets (noConflict)</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Multi-jQuery Dashboard (jQuery 2.2.4 + jQuery 3.7.1)</h1>
+      <p class="subtitle">Using jQuery.noConflict(true) so two independent jQuery versions run side-by-side without collisions</p>
+    </header>
+
+    <div class="widget-grid">
+      <!-- Managed by jQuery Version 1 (2.2.4) -->
+      <section id="carouselWidget" class="widget-box">
+        <h2>Widget 1: Carousel Slider <span class="badge" id="v1Badge">v1</span></h2>
+        <div class="carousel-slide active">Slide 1: Cluster CPU Utilization at 42%</div>
+        <div class="carousel-slide">Slide 2: 99.98% API Gateway Availability</div>
+        <div class="carousel-slide">Slide 3: 14 Active Microservice Deployments</div>
+        <div class="carousel-slide">Slide 4: Zero Critical Security Alerts</div>
+        <div class="carousel-slide">Slide 5: Automated Nightly Backups Verified</div>
+        <div class="btn-row">
+          <button id="nextSlideBtn" type="button">Next Slide (v1)</button>
+        </div>
+      </section>
+
+      <!-- Managed by jQuery Version 2 (3.7.1) -->
+      <section id="notificationWidget" class="widget-box">
+        <h2>Widget 2: Notifications &amp; Tooltips <span class="badge" id="v2Badge">v2</span></h2>
+        <p>Hover any status pill below for a Version 2 tooltip, or open the notification modal:</p>
+        <div class="btn-row">
+          <span class="badge tooltip-target" data-tip="Database replica lag: 4ms">DB Replica</span>
+          <span class="badge tooltip-target" data-tip="CDN cache hit ratio: 96.4%">Edge CDN</span>
+          <span class="badge tooltip-target" data-tip="Worker queue depth: 12 jobs">Queue</span>
+        </div>
+        <div class="btn-row">
+          <button id="openModalBtn" type="button">Open Notification Modal (v2)</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="notifModal" class="modal-overlay">
+    <div class="modal-card">
+      <h3>System Notification (jQuery v2)</h3>
+      <p>All scheduled maintenance tasks completed without downtime.</p>
+      <button id="closeModalBtn" type="button" class="secondary">Close</button>
+    </div>
+  </div>
+
+  <!-- Load jQuery Version 1 (2.2.4) and capture reference via noConflict(true) -->
+  <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+  <script>
+    const jqV1 = jQuery.noConflict(true);
+  </script>
+
+  <!-- Load jQuery Version 2 (3.7.1) and capture reference via noConflict(true) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    const jqV2 = jQuery.noConflict(true);
+  </script>
+
+  <script src="q09-multi-jquery-widgets.js"></script>
+</body>
+</html>

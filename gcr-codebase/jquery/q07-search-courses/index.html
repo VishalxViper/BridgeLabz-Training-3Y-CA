@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q7 - Search Courses</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Online Learning Course Catalog</h1>
+      <p class="subtitle">Real-time .keyup() filtering, matched text highlight via .css(), live count, and clear reset</p>
+    </header>
+
+    <div class="btn-row">
+      <input id="courseSearchInput" type="text" placeholder="Search courses (e.g., Cloud, Java, React)..." />
+      <button id="clearSearchBtn" type="button" class="secondary">Clear Search</button>
+    </div>
+
+    <p id="matchCount" class="badge">Showing 6 of 6 courses</p>
+
+    <section id="courseList" aria-label="Available Courses">
+      <article class="course-item" data-title="AWS Cloud Architecture">AWS Cloud Architecture</article>
+      <article class="course-item" data-title="Full-Stack JavaScript & jQuery">Full-Stack JavaScript &amp; jQuery</article>
+      <article class="course-item" data-title="Kubernetes & Docker DevOps">Kubernetes &amp; Docker DevOps</article>
+      <article class="course-item" data-title="Data Structures in Java">Data Structures in Java</article>
+      <article class="course-item" data-title="Linux Shell Scripting Mastery">Linux Shell Scripting Mastery</article>
+      <article class="course-item" data-title="Database Design & SQL Optimization">Database Design &amp; SQL Optimization</article>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q07-search-courses.js"></script>
+</body>
+</html>

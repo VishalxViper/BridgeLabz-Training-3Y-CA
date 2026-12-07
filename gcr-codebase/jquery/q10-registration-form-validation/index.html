@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q10 - Registration Form Validation</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Client-Side Registration Form</h1>
+      <p class="subtitle">Validates non-empty Name, unique valid Email, 8+ char Password, red borders via .css(), and success banner</p>
+    </header>
+
+    <form id="registrationForm" novalidate>
+      <div class="form-field">
+        <label for="regName">Full Name</label>
+        <input id="regName" type="text" placeholder="Enter your full name" />
+        <div id="nameError" class="field-error"></div>
+      </div>
+
+      <div class="form-field">
+        <label for="regEmail">Email Address (try admin@example.com to test uniqueness)</label>
+        <input id="regEmail" type="email" placeholder="you@domain.com" />
+        <div id="emailError" class="field-error"></div>
+      </div>
+
+      <div class="form-field">
+        <label for="regPassword">Password (minimum 8 characters)</label>
+        <input id="regPassword" type="password" placeholder="At least 8 characters" />
+        <div id="passwordError" class="field-error"></div>
+      </div>
+
+      <button type="submit">Register Account</button>
+    </form>
+
+    <div id="regSuccess" class="form-success" style="display:none;"></div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q10-registration-form-validation.js"></script>
+</body>
+</html>

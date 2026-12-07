@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Vishal Kumar",
+      "section": "CA",
+      "marks": 92,
+      "grade": "A"
+    },
+    {
+      "id": 2,
+      "name": "Ananya Sharma",
+      "section": "CB",
+      "marks": 84,
+      "grade": "A"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Verma",
+      "section": "CA",
+      "marks": 73,
+      "grade": "B"
+    },
+    {
+      "id": 4,
+      "name": "Meera Nair",
+      "section": "CC",
+      "marks": 64,
+      "grade": "C"
+    },
+    {
+      "id": 5,
+      "name": "Kabir Mehta",
+      "section": "CB",
+      "marks": 45,
+      "grade": "F"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q1 - Real-Time Live Search (jQuery AJAX)</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Live Product Search (Port 3001)</h1>
+      <p class="subtitle">Run: npx json-server --watch db.json --port 3001</p>
+    </header>
+
+    <input id="searchBox" type="search" placeholder="Search products by name..." autocomplete="off" />
+    <p id="loadingIndicator" class="loading-text" style="display:none;">Searching products...</p>
+    <section id="searchResults" class="product-grid" aria-live="polite"></section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q01-live-search.js"></script>
+</body>
+</html>

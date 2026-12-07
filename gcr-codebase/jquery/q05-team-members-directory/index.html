@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q5 - Team Members Directory</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Team Members Directory</h1>
+      <p class="subtitle">Click manager for direct reports, hover employee for .next() contact, click department for .children(), highlight random siblings, and collapse/expand via .parent() &amp; .find()</p>
+    </header>
+
+    <div class="btn-row">
+      <button id="randomSiblingBtn" type="button">Highlight Random Employee Siblings</button>
+    </div>
+
+    <section class="department-card" data-dept="Cloud Platform">
+      <div class="manager-header">Manager: Ananya Sharma (Cloud Platform)</div>
+      <ul class="member-list">
+        <li class="employee-item">Vishal Kumar &mdash; Cloud Engineer</li>
+        <div class="contact-info">Email: vishal@company.com | Ext: 401</div>
+
+        <li class="employee-item">Rohan Verma &mdash; Kubernetes Specialist</li>
+        <div class="contact-info">Email: rohan@company.com | Ext: 402</div>
+
+        <li class="employee-item">Meera Nair &mdash; SRE Analyst</li>
+        <div class="contact-info">Email: meera@company.com | Ext: 403</div>
+      </ul>
+      <div class="btn-row">
+        <button type="button" class="secondary toggle-team-btn">Collapse / Expand Team</button>
+      </div>
+    </section>
+
+    <section class="department-card" data-dept="Frontend UX">
+      <div class="manager-header">Manager: Kabir Mehta (Frontend UX)</div>
+      <ul class="member-list">
+        <li class="employee-item">Sneha Patel &mdash; UI Architect</li>
+        <div class="contact-info">Email: sneha@company.com | Ext: 501</div>
+
+        <li class="employee-item">Arjun Rao &mdash; Accessibility Lead</li>
+        <div class="contact-info">Email: arjun@company.com | Ext: 502</div>
+      </ul>
+      <div class="btn-row">
+        <button type="button" class="secondary toggle-team-btn">Collapse / Expand Team</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q05-team-members-directory.js"></script>
+</body>
+</html>

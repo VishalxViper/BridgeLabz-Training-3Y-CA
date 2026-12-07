@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q6 - Event Subscription Panel</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Event Subscription Panel</h1>
+      <p class="subtitle">Enable/disable notifications, dynamically add topics with .on(), and detach listeners with .off()</p>
+    </header>
+
+    <div class="btn-row">
+      <button id="subscribeAllBtn" type="button">Subscribe (Enable Notifications)</button>
+      <button id="unsubscribeAllBtn" type="button" class="danger">Unsubscribe (Disable Notifications)</button>
+    </div>
+
+    <div class="btn-row">
+      <input id="newTopicInput" type="text" placeholder="New topic (e.g., Security Alerts)..." />
+      <button id="addTopicBtn" type="button">Add Topic</button>
+    </div>
+
+    <ul id="topicList" class="topic-list">
+      <li class="topic-item">
+        <span class="topic-label">Product Releases</span>
+        <button type="button" class="danger remove-topic-btn">Unsubscribe &amp; Detach</button>
+      </li>
+      <li class="topic-item">
+        <span class="topic-label">Weekly Tech Digest</span>
+        <button type="button" class="danger remove-topic-btn">Unsubscribe &amp; Detach</button>
+      </li>
+      <li class="topic-item">
+        <span class="topic-label">Cloud Status Incidents</span>
+        <button type="button" class="danger remove-topic-btn">Unsubscribe &amp; Detach</button>
+      </li>
+      <li class="topic-item">
+        <span class="topic-label">Security Advisories</span>
+        <button type="button" class="danger remove-topic-btn">Unsubscribe &amp; Detach</button>
+      </li>
+      <li class="topic-item">
+        <span class="topic-label">Developer Webinars</span>
+        <button type="button" class="danger remove-topic-btn">Unsubscribe &amp; Detach</button>
+      </li>
+    </ul>
+
+    <div id="statusContainer" aria-live="polite"></div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q06-event-subscription-panel.js"></script>
+</body>
+</html>

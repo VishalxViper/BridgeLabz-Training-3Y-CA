@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q2 - Product Highlight</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Product Showcase</h1>
+      <p class="subtitle">Click card to highlight, hover for details, toggle Favorite, and check discount/stock attributes</p>
+    </header>
+
+    <section class="product-grid" aria-label="Featured Products">
+      <article class="product-card" data-discount="20%" data-stock="in-stock">
+        <h2>Mechanical Keyboard</h2>
+        <p>Price: $89 (20% Off)</p>
+        <button type="button" class="fav-btn">&#9825; Favorite</button>
+        <div class="extra-details">Hot-swappable tactile switches, aluminum frame, USB-C.</div>
+      </article>
+
+      <article class="product-card" data-stock="out-of-stock">
+        <h2>4K OLED Monitor</h2>
+        <p>Price: $649 (Out of Stock)</p>
+        <button type="button" class="fav-btn">&#9825; Favorite</button>
+        <div class="extra-details">27-inch UHD panel, 144Hz refresh rate, HDR400.</div>
+      </article>
+
+      <article class="product-card" data-discount="15%" data-stock="in-stock">
+        <h2>Noise-Cancelling Headphones</h2>
+        <p>Price: $149 (15% Off)</p>
+        <button type="button" class="fav-btn">&#9825; Favorite</button>
+        <div class="extra-details">35-hour battery life, multipoint Bluetooth 5.3.</div>
+      </article>
+
+      <article class="product-card" data-stock="in-stock">
+        <h2>Ergonomic Wireless Mouse</h2>
+        <p>Price: $59</p>
+        <button type="button" class="fav-btn">&#9825; Favorite</button>
+        <div class="extra-details">8000 DPI sensor, silent clicks, rechargeable cell.</div>
+      </article>
+
+      <article class="product-card" data-discount="10%" data-stock="out-of-stock">
+        <h2>Thunderbolt 4 Dock</h2>
+        <p>Price: $199 (10% Off &bull; Out of Stock)</p>
+        <button type="button" class="fav-btn">&#9825; Favorite</button>
+        <div class="extra-details">Dual 4K display output, 96W laptop charging.</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q02-product-highlight.js"></script>
+</body>
+</html>
